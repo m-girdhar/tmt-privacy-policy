@@ -107,8 +107,9 @@
   <h2>2. Google Play Billing and Purchases</h2>
 
   <p>
-    TMT uses Google Play Billing for applicable in-app
-    purchases and subscriptions.
+    TMT uses Google Play Billing for applicable in-app purchases
+    and subscriptions, including one-time purchases that provide
+    Lifetime access to eligible premium features.
   </p>
 
   <p>
@@ -119,16 +120,42 @@
 
   <p>
     The app may receive purchase-related information from
-    Google Play, such as product identifiers, purchase
-    status and entitlement information. This information
-    is used to verify purchases and provide the corresponding
-    app features.
+    Google Play, such as product identifiers, purchase status,
+    purchase tokens and entitlement information. This information
+    is processed by the app to verify purchases and provide the
+    corresponding app features.
   </p>
 
   <p>
-    Purchase processing and payment records are handled
-    according to Google's applicable terms, privacy policies
-    and legal requirements.
+    For Lifetime purchases, TMT stores the resulting membership
+    entitlement locally on the user's device after receiving
+    and processing a successful purchase confirmation from
+    Google Play. Users may use the Restore Purchases feature
+    to recover eligible purchases associated with their
+    Google Play account.
+  </p>
+
+  <p>
+    Lifetime access is subject to successful purchase verification
+    and the applicable Google Play purchase conditions. Restoring
+    an eligible purchase may require an active internet connection
+    and use of the Google Play account associated with the original
+    purchase.
+  </p>
+
+  <p>
+    Google Play handles payment processing, purchase records,
+    refunds and applicable payment-related requirements according
+    to its terms, policies and procedures.
+  </p>
+
+  <p>
+    TMT does not operate a developer-managed central purchase
+    database or user-account service. Locally stored membership
+    information may be lost if the app's storage is cleared or
+    the app is uninstalled. Users can use Restore Purchases after
+    reinstalling or changing devices, where an eligible purchase
+    is available through Google Play.
   </p>
 
   <h2>3. Google ML Kit Translation</h2>
@@ -255,6 +282,13 @@
     for applicable file operations. Actual access is
     subject to Android version and device permission
     controls.
+  </p>
+
+  <p>
+    TMT uses the Google Play Billing permission to support
+    applicable in-app purchases. This permission enables
+    the app to communicate with Google Play's billing
+    service; payment processing is handled by Google Play.
   </p>
 
   <p>
